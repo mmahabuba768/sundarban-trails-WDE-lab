@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sundarban Trails | Explore Bangladesh (ID: 261-16-035)</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Slider & card image sizing for <img> elements */
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.62);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#home" class="brand-logo">Sundarban Trails</a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#destinations" class="nav-link">Destinations</a></li>
+        <li><a href="#packages" class="nav-link">Packages</a></li>
+        <li><a href="#booking" class="nav-link">Booking</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME + SLIDER -->
+    <section id="home" class="hero-slider" aria-label="Destination Slider">
+      <div class="slides-track">
+        <article class="slide active">
+          <img src="images/Sundarban.jpg" alt="Sundarbans mangrove waterways and eco-cruise"/>
+          <div class="slide-overlay">
+            <h1>Sundarban Trails — Explore Bangladesh</h1>
+            <p>Guided domestic tours across the Sundarbans, Cox's Bazar, Sylhet, and Bandarban.</p>
+            <a href="#booking" class="btn btn-accent">Book Now</a>
+          </div>
+        </article>
+
+        <article class="slide">
+          <img src="images/coxs bazar.jpg" alt="Cox's Bazar sea beach and Marine Drive"/>
+          <div class="slide-overlay">
+            <h2>Cox's Bazar Coastal Retreat</h2>
+            <p>3-day beach and Marine Drive tour departing from Dhaka.</p>
+            <a href="#booking" class="btn btn-accent">Book Now</a>
+          </div>
+        </article>
+
+        <article class="slide">
+          <img src="images/bandarban.jpg" alt="Bandarban hills and eco trails"/>
+          <div class="slide-overlay">
+            <h2>Sylhet &amp; Bandarban Adventures</h2>
+            <p>Transparent pricing with a 10% group discount for 5 or more travelers.</p>
+            <a href="#booking" class="btn btn-accent">Book Now</a>
+          </div>
+        </article>
+      </div>
+
+      <button type="button" class="slider-control prev" id="prevSlideBtn" aria-label="Previous slide">&#10094;</button>
+      <button type="button" class="slider-control next" id="nextSlideBtn" aria-label="Next slide">&#10095;</button>
+    </section>
+
+    <section class="container page-section">
+      <div class="welcome-card">
+        <h2 class="section-heading">Welcome to Sundarban Trails</h2>
+        <p>Based in Dhaka, Sundarban Trails makes domestic travel simple by offering clear itineraries, per-person package comparisons, and live cost estimates online.</p>
+        <p class="price-highlight">Featured Package: Sundarbans Mangrove (3D/2N) — BDT 9,500 <span>/ person</span></p>
+        <div class="action-row">
+          <a href="#booking" class="btn btn-primary">Book Now</a>
+          <a href="#destinations" class="btn btn-outline">View Destinations</a>
+        </div>
+      </div>
+
+      <!-- 2. ABOUT + GUIDES & STAFF -->
+      <section id="about" class="page-section">
+        <h2 class="section-heading">About Us &amp; Our Guides</h2>
+        <p class="lead-text">Founded in Dhaka to replace scattered social-media posts and phone inquiries with organized, safe domestic tours.</p>
+        <div class="card-grid mt-lg">
+          <article class="card">
+            <img src="images/shahriar.jpg.jpeg" alt="Shahriar Nafiz - Senior Forest Guide" />
+            <div class="card-body">
+              <h3>Shahriar Nafiz</h3>
+              <p class="member-role">Senior Forest Guide</p>
+              <p>10+ years leading Sundarbans river cruises and wildlife trails.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/mahabuba.jpg.jpeg" alt="Mahabuba Maha - Hill & Tea Tour Lead" />
+            <div class="card-body">
+              <h3>Mahabuba Maha</h3>
+              <p class="member-role">Hill &amp; Tea Tour Lead</p>
+              <p>Coordinates Bandarban hills and Srimangal tea garden trips.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/mukta.jpg.jpeg" alt="Fahmida Mukta - Dhaka Operations Staff" />
+            <div class="card-body">
+              <h3>Fahmida Mukta</h3>
+              <p class="member-role">Dhaka Operations Staff</p>
+              <p>Manages coach transfers, hotel bookings, and travel schedules.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. DESTINATIONS + FILTER -->
+      <section id="destinations" class="page-section">
+        <h2 class="section-heading">Destinations</h2>
+        <div class="filter-panel">
+          <div class="field-group">
+            <label for="regionFilter">Filter by Region</label>
+            <select id="regionFilter">
+              <option value="all">All Regions</option>
+              <option value="Sundarban">Sundarbans</option>
+              <option value="coastal">Cox's Bazar</option>
+              <option value="sylhet">Sylhet</option>
+              <option value="bandarban">Bandarban</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="priceRangeFilter">Max Price: <strong id="priceRangeValue">BDT 15,000</strong></label>
+            <input type="range" id="priceRangeFilter" min="5000" max="15000" step="500" value="15000" />
+          </div>
+        </div>
+        <p class="filter-status" id="filterCountText">Showing 4 of 4 destinations</p>
+
+        <div class="card-grid">
+          <article class="card destination-card" data-region="Sundarban" data-price="9500">
+            <img src="images/Sundarban.jpg" alt="Sundarban Mangrove destination" />
+            <div class="card-body">
+              <h3>Sundarbans Mangrove</h3>
+              <p>Day 1 Khulna &amp; Karamjal, Day 2 Kotka &amp; Jamtola, Day 3 Return to Dhaka.</p>
+              <p class="price">BDT 9,500 / person</p>
+              <a href="#booking" class="btn btn-primary">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card destination-card" data-region="coastal" data-price="7500">
+            <img src="images/coxs bazar.jpg" alt="Cox's Bazar & Inani destination" />
+            <div class="card-body">
+              <h3>Cox's Bazar &amp; Inani</h3>
+              <p>Day 1 Beach arrival, Day 2 Marine Drive &amp; Himchari, Day 3 Inani &amp; return.</p>
+              <p class="price">BDT 7,500 / person</p>
+              <a href="#booking" class="btn btn-primary">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card destination-card" data-region="sylhet" data-price="6500">
+            <img src="images/sreemangal.jpg" alt="Sylhet Tea Valley destination" />
+            <div class="card-body">
+              <h3>Sylhet Tea Valley</h3>
+              <p>Day 1 Tea gardens &amp; Lawachara, Day 2 Ratargul swamp &amp; return.</p>
+              <p class="price">BDT 6,500 / person</p>
+              <a href="#booking" class="btn btn-primary">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card destination-card" data-region="bandarban" data-price="11000">
+            <img src="images/bandarban.jpg" alt="Bandarban & Nilgiri destination" />
+            <div class="card-body">
+              <h3>Bandarban &amp; Nilgiri</h3>
+              <p>Day 1 Chimbuk &amp; Nilgiri, Day 2 Hill viewpoints, Day 3 Return to Dhaka.</p>
+              <p class="price">BDT 11,000 / person</p>
+              <a href="#booking" class="btn btn-primary">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. PACKAGES & PRICING TABLE -->
+      <section id="packages" class="page-section">
+        <h2 class="section-heading">Packages &amp; Pricing Comparison</h2>
+        <div class="table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Package</th>
+                <th>Duration</th>
+                <th>Inclusions</th>
+                <th>Price / Person</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Sylhet &amp; Srimangal</td><td>2 Days / 1 Night</td><td>AC Bus, Eco Resort, Breakfast, Guide</td><td>BDT 6,500</td></tr>
+              <tr><td>Cox's Bazar &amp; Inani</td><td>3 Days / 2 Nights</td><td>AC Coach, Beach Hotel, Breakfast, Sightseeing</td><td>BDT 7,500</td></tr>
+              <tr><td>Sundarbans Mangrove</td><td>3 Days / 2 Nights</td><td>AC Bus, Cruise Cabin, All Meals, Forest Permits</td><td>BDT 9,500</td></tr>
+              <tr><td>Bandarban &amp; Nilgiri</td><td>3 Days / 2 Nights</td><td>AC Bus, Hill Jeep, Resort, Guide</td><td>BDT 11,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 5. BOOKING + VALIDATION + LIVE COST ESTIMATOR -->
+      <section id="booking" class="page-section">
+        <h2 class="section-heading">Booking &amp; Live Cost Estimator</h2>
+        <div class="two-col-layout">
+          <form id="bookingForm" class="form-card" novalidate>
+            <div class="field-group">
+              <label for="bookingName">Full Name</label>
+              <input type="text" id="bookingName" required />
+              <small class="error-text" id="bookingNameError"></small>
+            </div>
+            <div class="field-group">
+              <label for="bookingEmail">Email</label>
+              <input type="email" id="bookingEmail" required />
+              <small class="error-text" id="bookingEmailError"></small>
+            </div>
+            <div class="field-group">
+              <label for="bookingPhone">Phone</label>
+              <input type="tel" id="bookingPhone" required />
+              <small class="error-text" id="bookingPhoneError"></small>
+            </div>
+            <div class="field-group">
+              <label for="travelDate">Travel Date</label>
+              <input type="date" id="travelDate" required />
+              <small class="error-text" id="travelDateError"></small>
+            </div>
+            <div class="field-group">
+              <label for="travelerCount">Number of Travelers</label>
+              <input type="number" id="travelerCount" min="1" value="1" required />
+              <small class="error-text" id="travelerCountError"></small>
+            </div>
+            <div class="field-group">
+              <label for="bookingDestination">Destination</label>
+              <select id="bookingDestination">
+                <option value="6500" data-label="Sylhet &amp; Srimangal">Sylhet &amp; Srimangal (BDT 6,500)</option>
+                <option value="7500" data-label="Cox's Bazar &amp; Inani">Cox's Bazar &amp; Inani (BDT 7,500)</option>
+                <option value="9500" data-label="Sundarbans Mangrove" selected>Sundarbans Mangrove (BDT 9,500)</option>
+                <option value="11000" data-label="Bandarban &amp; Nilgiri">Bandarban &amp; Nilgiri (BDT 11,000)</option>
+              </select>
+            </div>
+            <fieldset class="field-group">
+              <legend>Tour Type</legend>
+              <label class="choice-label"><input type="radio" name="tourType" value="group" checked /> Group Tour</label>
+              <label class="choice-label"><input type="radio" name="tourType" value="private" /> Private Tour</label>
+            </fieldset>
+            <fieldset class="field-group">
+              <legend>Add-ons (Per Person)</legend>
+              <label class="choice-label"><input type="checkbox" class="addon-checkbox" value="1500" /> Hotel Upgrade (+BDT 1,500)</label>
+              <label class="choice-label"><input type="checkbox" class="addon-checkbox" value="1000" /> Guide Add-on (+BDT 1,000)</label>
+            </fieldset>
+            <div class="field-group">
+              <label for="bookingNotes">Notes</label>
+              <textarea id="bookingNotes" rows="2"></textarea>
+            </div>
+            <div id="bookingStatusMessage" class="status-box" role="status" aria-live="polite"></div>
+            <div class="action-row">
+              <button type="submit" class="btn btn-primary">Submit Booking</button>
+              <button type="reset" class="btn btn-outline" id="resetBookingForm">Reset</button>
+            </div>
+          </form>
+
+          <aside class="estimator-card">
+            <h3>Cost Estimate</h3>
+            <div class="estimate-line"><span>Package:</span> <strong id="estPackageName">Sundarbans Mangrove</strong></div>
+            <div class="estimate-line"><span>Travelers:</span> <strong id="estTravelers">1</strong></div>
+            <div class="estimate-line"><span>Subtotal:</span> <strong>BDT <span id="estSubtotal">9,500</span></strong></div>
+            <div class="estimate-line discount-line"><span>Discount (10% for 5+):</span> <strong>- BDT <span id="estDiscount">0</span></strong></div>
+            <hr class="divider" />
+            <div class="estimate-line final-line"><span>Final Amount:</span> <strong>BDT <span id="estFinalAmount">9,500</span></strong></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 6. CONTACT + FAQ ACCORDION + FORM -->
+      <section id="contact" class="page-section">
+        <h2 class="section-heading">Contact &amp; FAQ</h2>
+        <div class="two-col-layout">
+          <div class="info-panel">
+            <h3>Office Details</h3>
+            <p>Dhanmondi, Dhaka-1205 | Phone: +880 1700-000000 | info@sundarbantrails.com</p>
+            <div class="accordion">
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>How does the 10% group discount work?</span>
+                  <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>Bookings with 5 or more travelers get an automatic 10% discount.</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>Where do tours start?</span>
+                  <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>All tours start from Dhaka with scheduled pickup points.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="form-card" novalidate>
+            <h3>Send a Message</h3>
+            <div class="field-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" />
+              <small class="error-text" id="contactNameError"></small>
+            </div>
+            <div class="field-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" />
+              <small class="error-text" id="contactEmailError"></small>
+            </div>
+            <div class="field-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" />
+              <small class="error-text" id="contactSubjectError"></small>
+            </div>
+            <div class="field-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="3"></textarea>
+              <small class="error-text" id="contactMessageError"></small>
+            </div>
+            <div id="contactStatusMessage" class="status-box" role="status" aria-live="polite"></div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">&#8593;</button>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Sundarban Trails, Dhaka | Prepared by Mahabuba Mim (ID: 261-16-035)</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
